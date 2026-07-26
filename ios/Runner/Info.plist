@@ -45,5 +45,11 @@
 	<true/>
 	<key>UIApplicationSupportsIndirectInputEvents</key>
 	<true/>
+	<key>NSCameraUsageDescription</key>
+	<string>This app needs camera access to capture photos of food for classification.</string>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>This app needs gallery access to let you choose food photos for classification.</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>This app needs microphone access for video recording capabilities.</string>
 </dict>
 </plist>
